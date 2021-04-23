@@ -6,3 +6,5 @@ Here is my documentation
 ---|---|---|---
 
 ![This is a sample image](https://github.com/TessMathew/User-Assistance-1-Tesss/blob/main/image%201.png)
+
+[tessmatthew@gmail.com](mailto: tessmatthew@gmail.com)
